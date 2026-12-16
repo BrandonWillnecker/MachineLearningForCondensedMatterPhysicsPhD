@@ -1,0 +1,107 @@
+#Graph Network for Electron On Graphene eta 0_tmp__graph_structure.txt
+#Nodes
+Node ID = 0
+Node Type = INPUT
+Node Active = TRUE
+Node Bias = 0
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 0
+Node In-Edge IDs = []
+Node Out-Edge IDs = [6, 8, 12, ]
+
+Node ID = 1
+Node Type = INPUT
+Node Active = TRUE
+Node Bias = 0
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 0
+Node In-Edge IDs = []
+Node Out-Edge IDs = [5, 7, 9, 10, ]
+
+Node ID = 2
+Node Type = OUTPUT
+Node Active = TRUE
+Node Bias = 0
+Node Avtivation = SIGMOID
+Node Activation Parameter = 1
+Node Layer Index = 4096
+Node In-Edge IDs = [6, 7, 8, 9, 11, 13, ]
+Node Out-Edge IDs = []
+
+Node ID = 3
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.806086
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 2048
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 4
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.657275
+Node Avtivation = SIN_SQR
+Node Activation Parameter = 1
+Node Layer Index = 2048
+Node In-Edge IDs = [5, 10, 12, ]
+Node Out-Edge IDs = [11, 13, ]
+
+#Edges
+Edge ID = 5
+Edge Active = FALSE
+Edge Weight = -0.899046
+From Node ID = 1
+To Node ID = 4
+
+Edge ID = 6
+Edge Active = TRUE
+Edge Weight = -0.0512139
+From Node ID = 0
+To Node ID = 2
+
+Edge ID = 7
+Edge Active = FALSE
+Edge Weight = -0.277746
+From Node ID = 1
+To Node ID = 2
+
+Edge ID = 8
+Edge Active = TRUE
+Edge Weight = -0.654145
+From Node ID = 0
+To Node ID = 2
+
+Edge ID = 9
+Edge Active = TRUE
+Edge Weight = -0.749381
+From Node ID = 1
+To Node ID = 2
+
+Edge ID = 10
+Edge Active = TRUE
+Edge Weight = 0.794038
+From Node ID = 1
+To Node ID = 4
+
+Edge ID = 11
+Edge Active = TRUE
+Edge Weight = -0.662821
+From Node ID = 4
+To Node ID = 2
+
+Edge ID = 12
+Edge Active = TRUE
+Edge Weight = 0.393822
+From Node ID = 0
+To Node ID = 4
+
+Edge ID = 13
+Edge Active = TRUE
+Edge Weight = -0.58692
+From Node ID = 4
+To Node ID = 2
+

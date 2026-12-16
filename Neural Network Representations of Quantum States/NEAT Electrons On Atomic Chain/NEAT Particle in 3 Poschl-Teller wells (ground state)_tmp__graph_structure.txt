@@ -1,0 +1,839 @@
+#Graph Network for NEAT Particle in 3 Poschl-Teller wells (ground state)_tmp__graph_structure.txt
+#Nodes
+Node ID = 0
+Node Type = INPUT
+Node Active = TRUE
+Node Bias = 0
+Node Avtivation = SIGMOID
+Node Activation Parameter = 1
+Node Layer Index = 0
+Node In-Edge IDs = []
+Node Out-Edge IDs = [37, 38, 40, 42, 43, 44, 46, 69, ]
+
+Node ID = 1
+Node Type = OUTPUT
+Node Active = TRUE
+Node Bias = 0
+Node Avtivation = SIGMOID
+Node Activation Parameter = 1
+Node Layer Index = 256
+Node In-Edge IDs = [37, 39, 41, 42, 47, 49, 51, 104, ]
+Node Out-Edge IDs = []
+
+Node ID = 2
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.0627293
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 72
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 3
+Node Type = HIDDEN
+Node Active = FALSE
+Node Bias = -0.0196014
+Node Avtivation = SWISH
+Node Activation Parameter = 1
+Node Layer Index = 128
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 4
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.653681
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 68
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 5
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -1.34069
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 192
+Node In-Edge IDs = [48, 52, 54, 57, ]
+Node Out-Edge IDs = [49, 50, ]
+
+Node ID = 6
+Node Type = HIDDEN
+Node Active = FALSE
+Node Bias = 0.702571
+Node Avtivation = SIGMOID
+Node Activation Parameter = 1
+Node Layer Index = 64
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 7
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.823031
+Node Avtivation = SOFT_PLUS
+Node Activation Parameter = 1
+Node Layer Index = 84
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 8
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.126712
+Node Avtivation = SIGMOID
+Node Activation Parameter = 1
+Node Layer Index = 128
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 9
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.882027
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 128
+Node In-Edge IDs = [36, 38, 40, 45, 46, 58, 60, ]
+Node Out-Edge IDs = [39, 41, 47, 48, 52, 53, 56, 61, 63, 66, 70, 72, 97, ]
+
+Node ID = 10
+Node Type = HIDDEN
+Node Active = FALSE
+Node Bias = 0.0584384
+Node Avtivation = SOFT_PLUS
+Node Activation Parameter = 1
+Node Layer Index = 82
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 11
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.308962
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 64
+Node In-Edge IDs = [43, 44, ]
+Node Out-Edge IDs = [36, 45, 55, 58, 59, 64, 76, 78, 79, 81, 83, 89, 93, 110, 114, ]
+
+Node ID = 12
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 1.61774
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 224
+Node In-Edge IDs = [50, 55, ]
+Node Out-Edge IDs = [51, ]
+
+Node ID = 13
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.0148892
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 68
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 14
+Node Type = HIDDEN
+Node Active = FALSE
+Node Bias = 0.627509
+Node Avtivation = SWISH
+Node Activation Parameter = 1
+Node Layer Index = 160
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 15
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.768913
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 160
+Node In-Edge IDs = [53, 56, 62, 63, ]
+Node Out-Edge IDs = [54, 57, ]
+
+Node ID = 16
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.924135
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 70
+Node In-Edge IDs = [91, 110, ]
+Node Out-Edge IDs = [92, 108, ]
+
+Node ID = 17
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -3.33543
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 96
+Node In-Edge IDs = [59, 65, 68, 107, ]
+Node Out-Edge IDs = [60, ]
+
+Node ID = 18
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -1.43589
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 144
+Node In-Edge IDs = [61, 66, 69, 71, 73, ]
+Node Out-Edge IDs = [62, ]
+
+Node ID = 19
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.49402
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 72
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 20
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.778362
+Node Avtivation = SWISH
+Node Activation Parameter = 1
+Node Layer Index = 80
+Node In-Edge IDs = [64, 77, 82, 94, ]
+Node Out-Edge IDs = [35, 65, 67, 74, 85, 87, 95, 112, ]
+
+Node ID = 21
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.188134
+Node Avtivation = SOFT_PLUS
+Node Activation Parameter = 1
+Node Layer Index = 88
+Node In-Edge IDs = [67, 75, 78, 86, 99, 103, 115, ]
+Node Out-Edge IDs = [68, 107, ]
+
+Node ID = 22
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.47613
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 82
+Node In-Edge IDs = [87, 95, 113, ]
+Node Out-Edge IDs = [88, 96, 100, 105, 109, ]
+
+Node ID = 23
+Node Type = HIDDEN
+Node Active = FALSE
+Node Bias = -0.442781
+Node Avtivation = SWISH
+Node Activation Parameter = 1
+Node Layer Index = 136
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 24
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.507973
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 136
+Node In-Edge IDs = [70, 72, 98, ]
+Node Out-Edge IDs = [71, 73, ]
+
+Node ID = 25
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.684431
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 132
+Node In-Edge IDs = [97, ]
+Node Out-Edge IDs = [98, ]
+
+Node ID = 26
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -1.02303
+Node Avtivation = SWISH
+Node Activation Parameter = 1
+Node Layer Index = 84
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 27
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.736281
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 72
+Node In-Edge IDs = [76, 80, 81, 84, 90, 92, 93, ]
+Node Out-Edge IDs = [77, 82, 94, 111, ]
+
+Node ID = 28
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.362837
+Node Avtivation = SWISH
+Node Activation Parameter = 1
+Node Layer Index = 84
+Node In-Edge IDs = [35, 74, 85, 88, 96, 101, 106, 111, ]
+Node Out-Edge IDs = [75, 86, 99, 102, 104, ]
+
+Node ID = 29
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.131159
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 68
+Node In-Edge IDs = [79, 83, 89, ]
+Node Out-Edge IDs = [80, 84, 90, 91, ]
+
+Node ID = 30
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.863649
+Node Avtivation = ID
+Node Activation Parameter = 1
+Node Layer Index = 83
+Node In-Edge IDs = []
+Node Out-Edge IDs = []
+
+Node ID = 31
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.00883606
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 86
+Node In-Edge IDs = [102, 108, 109, ]
+Node Out-Edge IDs = [103, ]
+
+Node ID = 32
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -1.23239
+Node Avtivation = SOFT_PLUS
+Node Activation Parameter = 1
+Node Layer Index = 83
+Node In-Edge IDs = [100, 105, ]
+Node Out-Edge IDs = [101, 106, ]
+
+Node ID = 33
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = 0.278925
+Node Avtivation = SWISH
+Node Activation Parameter = 1
+Node Layer Index = 81
+Node In-Edge IDs = [112, ]
+Node Out-Edge IDs = [113, ]
+
+Node ID = 34
+Node Type = HIDDEN
+Node Active = TRUE
+Node Bias = -0.501743
+Node Avtivation = TANH
+Node Activation Parameter = 1
+Node Layer Index = 76
+Node In-Edge IDs = [114, ]
+Node Out-Edge IDs = [115, ]
+
+#Edges
+Edge ID = 35
+Edge Active = TRUE
+Edge Weight = 0.291642
+From Node ID = 20
+To Node ID = 28
+
+Edge ID = 36
+Edge Active = TRUE
+Edge Weight = 0.980569
+From Node ID = 11
+To Node ID = 9
+
+Edge ID = 37
+Edge Active = FALSE
+Edge Weight = -0.110653
+From Node ID = 0
+To Node ID = 1
+
+Edge ID = 38
+Edge Active = TRUE
+Edge Weight = -0.608232
+From Node ID = 0
+To Node ID = 9
+
+Edge ID = 39
+Edge Active = TRUE
+Edge Weight = 1.52579
+From Node ID = 9
+To Node ID = 1
+
+Edge ID = 40
+Edge Active = FALSE
+Edge Weight = -0.0946226
+From Node ID = 0
+To Node ID = 9
+
+Edge ID = 41
+Edge Active = TRUE
+Edge Weight = 1.322
+From Node ID = 9
+To Node ID = 1
+
+Edge ID = 42
+Edge Active = TRUE
+Edge Weight = -0.90988
+From Node ID = 0
+To Node ID = 1
+
+Edge ID = 43
+Edge Active = TRUE
+Edge Weight = 0.0841798
+From Node ID = 0
+To Node ID = 11
+
+Edge ID = 44
+Edge Active = TRUE
+Edge Weight = 1.18689
+From Node ID = 0
+To Node ID = 11
+
+Edge ID = 45
+Edge Active = TRUE
+Edge Weight = 0.852924
+From Node ID = 11
+To Node ID = 9
+
+Edge ID = 46
+Edge Active = TRUE
+Edge Weight = -0.0276417
+From Node ID = 0
+To Node ID = 9
+
+Edge ID = 47
+Edge Active = FALSE
+Edge Weight = -0.0125001
+From Node ID = 9
+To Node ID = 1
+
+Edge ID = 48
+Edge Active = TRUE
+Edge Weight = 1.05383
+From Node ID = 9
+To Node ID = 5
+
+Edge ID = 49
+Edge Active = FALSE
+Edge Weight = -0.16714
+From Node ID = 5
+To Node ID = 1
+
+Edge ID = 50
+Edge Active = TRUE
+Edge Weight = -3.39798
+From Node ID = 5
+To Node ID = 12
+
+Edge ID = 51
+Edge Active = TRUE
+Edge Weight = -0.869358
+From Node ID = 12
+To Node ID = 1
+
+Edge ID = 52
+Edge Active = FALSE
+Edge Weight = 0.322607
+From Node ID = 9
+To Node ID = 5
+
+Edge ID = 53
+Edge Active = TRUE
+Edge Weight = -0.758481
+From Node ID = 9
+To Node ID = 15
+
+Edge ID = 54
+Edge Active = TRUE
+Edge Weight = -0.853459
+From Node ID = 15
+To Node ID = 5
+
+Edge ID = 55
+Edge Active = TRUE
+Edge Weight = 1.09429
+From Node ID = 11
+To Node ID = 12
+
+Edge ID = 56
+Edge Active = FALSE
+Edge Weight = -0.0421238
+From Node ID = 9
+To Node ID = 15
+
+Edge ID = 57
+Edge Active = TRUE
+Edge Weight = -0.75005
+From Node ID = 15
+To Node ID = 5
+
+Edge ID = 58
+Edge Active = FALSE
+Edge Weight = 0.354268
+From Node ID = 11
+To Node ID = 9
+
+Edge ID = 59
+Edge Active = TRUE
+Edge Weight = -0.0234639
+From Node ID = 11
+To Node ID = 17
+
+Edge ID = 60
+Edge Active = TRUE
+Edge Weight = -0.0222745
+From Node ID = 17
+To Node ID = 9
+
+Edge ID = 61
+Edge Active = FALSE
+Edge Weight = -0.702915
+From Node ID = 9
+To Node ID = 18
+
+Edge ID = 62
+Edge Active = TRUE
+Edge Weight = -0.027578
+From Node ID = 18
+To Node ID = 15
+
+Edge ID = 63
+Edge Active = TRUE
+Edge Weight = 0.018548
+From Node ID = 9
+To Node ID = 15
+
+Edge ID = 64
+Edge Active = FALSE
+Edge Weight = 0.56409
+From Node ID = 11
+To Node ID = 20
+
+Edge ID = 65
+Edge Active = TRUE
+Edge Weight = -0.310601
+From Node ID = 20
+To Node ID = 17
+
+Edge ID = 66
+Edge Active = TRUE
+Edge Weight = 0.850384
+From Node ID = 9
+To Node ID = 18
+
+Edge ID = 67
+Edge Active = FALSE
+Edge Weight = -0.179379
+From Node ID = 20
+To Node ID = 21
+
+Edge ID = 68
+Edge Active = TRUE
+Edge Weight = -1.84376
+From Node ID = 21
+To Node ID = 17
+
+Edge ID = 69
+Edge Active = TRUE
+Edge Weight = -2.06358
+From Node ID = 0
+To Node ID = 18
+
+Edge ID = 70
+Edge Active = TRUE
+Edge Weight = -0.136477
+From Node ID = 9
+To Node ID = 24
+
+Edge ID = 71
+Edge Active = TRUE
+Edge Weight = -1.53526
+From Node ID = 24
+To Node ID = 18
+
+Edge ID = 72
+Edge Active = TRUE
+Edge Weight = -0.825995
+From Node ID = 9
+To Node ID = 24
+
+Edge ID = 73
+Edge Active = TRUE
+Edge Weight = -1.14473
+From Node ID = 24
+To Node ID = 18
+
+Edge ID = 74
+Edge Active = FALSE
+Edge Weight = 0.313733
+From Node ID = 20
+To Node ID = 28
+
+Edge ID = 75
+Edge Active = TRUE
+Edge Weight = 1.07888
+From Node ID = 28
+To Node ID = 21
+
+Edge ID = 76
+Edge Active = FALSE
+Edge Weight = 0.581131
+From Node ID = 11
+To Node ID = 27
+
+Edge ID = 77
+Edge Active = TRUE
+Edge Weight = -1.15708
+From Node ID = 27
+To Node ID = 20
+
+Edge ID = 78
+Edge Active = FALSE
+Edge Weight = -0.695534
+From Node ID = 11
+To Node ID = 21
+
+Edge ID = 79
+Edge Active = TRUE
+Edge Weight = -1.33252
+From Node ID = 11
+To Node ID = 29
+
+Edge ID = 80
+Edge Active = FALSE
+Edge Weight = -0.702477
+From Node ID = 29
+To Node ID = 27
+
+Edge ID = 81
+Edge Active = FALSE
+Edge Weight = -0.161468
+From Node ID = 11
+To Node ID = 27
+
+Edge ID = 82
+Edge Active = TRUE
+Edge Weight = -1.70399
+From Node ID = 27
+To Node ID = 20
+
+Edge ID = 83
+Edge Active = TRUE
+Edge Weight = -2.20117
+From Node ID = 11
+To Node ID = 29
+
+Edge ID = 84
+Edge Active = TRUE
+Edge Weight = 0.725994
+From Node ID = 29
+To Node ID = 27
+
+Edge ID = 85
+Edge Active = TRUE
+Edge Weight = -0.36203
+From Node ID = 20
+To Node ID = 28
+
+Edge ID = 86
+Edge Active = TRUE
+Edge Weight = -0.0362676
+From Node ID = 28
+To Node ID = 21
+
+Edge ID = 87
+Edge Active = TRUE
+Edge Weight = -0.778626
+From Node ID = 20
+To Node ID = 22
+
+Edge ID = 88
+Edge Active = TRUE
+Edge Weight = 0.832433
+From Node ID = 22
+To Node ID = 28
+
+Edge ID = 89
+Edge Active = TRUE
+Edge Weight = -0.580975
+From Node ID = 11
+To Node ID = 29
+
+Edge ID = 90
+Edge Active = FALSE
+Edge Weight = -0.384092
+From Node ID = 29
+To Node ID = 27
+
+Edge ID = 91
+Edge Active = TRUE
+Edge Weight = 0.68756
+From Node ID = 29
+To Node ID = 16
+
+Edge ID = 92
+Edge Active = TRUE
+Edge Weight = 0.250159
+From Node ID = 16
+To Node ID = 27
+
+Edge ID = 93
+Edge Active = TRUE
+Edge Weight = 0.917349
+From Node ID = 11
+To Node ID = 27
+
+Edge ID = 94
+Edge Active = TRUE
+Edge Weight = -1.31111
+From Node ID = 27
+To Node ID = 20
+
+Edge ID = 95
+Edge Active = FALSE
+Edge Weight = -0.444554
+From Node ID = 20
+To Node ID = 22
+
+Edge ID = 96
+Edge Active = FALSE
+Edge Weight = -0.411449
+From Node ID = 22
+To Node ID = 28
+
+Edge ID = 97
+Edge Active = TRUE
+Edge Weight = 0.840647
+From Node ID = 9
+To Node ID = 25
+
+Edge ID = 98
+Edge Active = TRUE
+Edge Weight = -0.518702
+From Node ID = 25
+To Node ID = 24
+
+Edge ID = 99
+Edge Active = TRUE
+Edge Weight = 1.34271
+From Node ID = 28
+To Node ID = 21
+
+Edge ID = 100
+Edge Active = TRUE
+Edge Weight = -1.55468
+From Node ID = 22
+To Node ID = 32
+
+Edge ID = 101
+Edge Active = TRUE
+Edge Weight = -0.0924533
+From Node ID = 32
+To Node ID = 28
+
+Edge ID = 102
+Edge Active = TRUE
+Edge Weight = -1.66276
+From Node ID = 28
+To Node ID = 31
+
+Edge ID = 103
+Edge Active = TRUE
+Edge Weight = -1.91873
+From Node ID = 31
+To Node ID = 21
+
+Edge ID = 104
+Edge Active = TRUE
+Edge Weight = 0.424899
+From Node ID = 28
+To Node ID = 1
+
+Edge ID = 105
+Edge Active = TRUE
+Edge Weight = -0.157405
+From Node ID = 22
+To Node ID = 32
+
+Edge ID = 106
+Edge Active = TRUE
+Edge Weight = -0.471935
+From Node ID = 32
+To Node ID = 28
+
+Edge ID = 107
+Edge Active = TRUE
+Edge Weight = -1.16644
+From Node ID = 21
+To Node ID = 17
+
+Edge ID = 108
+Edge Active = TRUE
+Edge Weight = -0.793894
+From Node ID = 16
+To Node ID = 31
+
+Edge ID = 109
+Edge Active = TRUE
+Edge Weight = -0.0831556
+From Node ID = 22
+To Node ID = 31
+
+Edge ID = 110
+Edge Active = TRUE
+Edge Weight = 1.37585
+From Node ID = 11
+To Node ID = 16
+
+Edge ID = 111
+Edge Active = TRUE
+Edge Weight = 0.334697
+From Node ID = 27
+To Node ID = 28
+
+Edge ID = 112
+Edge Active = TRUE
+Edge Weight = 0.601207
+From Node ID = 20
+To Node ID = 33
+
+Edge ID = 113
+Edge Active = TRUE
+Edge Weight = -0.77677
+From Node ID = 33
+To Node ID = 22
+
+Edge ID = 114
+Edge Active = TRUE
+Edge Weight = -1.04671
+From Node ID = 11
+To Node ID = 34
+
+Edge ID = 115
+Edge Active = TRUE
+Edge Weight = 0.0488609
+From Node ID = 34
+To Node ID = 21
+
