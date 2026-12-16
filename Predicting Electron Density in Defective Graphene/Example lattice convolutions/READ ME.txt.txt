@@ -1,0 +1,7 @@
+#Lattice convolution
+
+(1) The array of atoms [(x,y),...] is converted to a lattice/graph of atom locations and edges showing the neirest neighbour atoms
+(2) Four convolutions are done with vertical, horizontal and two diagonal kernels to separate out the information needed to identify the bond types and 
+hence defect type at each pixel
+(3) The four convolutions are then recombined into a single image using CMYK channels to show the information. This is NOT the input into the network. 
+This is just for us to see what the results are for all 4 convolutions in a single image.
